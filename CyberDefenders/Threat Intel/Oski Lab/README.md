@@ -202,19 +202,20 @@ Plataforma comercial que extrae automáticamente la configuración del malware (
 6. Exfiltra al C2 vía HTTP POST (T1071).
 7. Tras 5 s, `cmd.exe` borra `VPN.exe` y `C:\ProgramData\*.dll` (T1070.004).
 
-### Mapa MITRE
+### Mapa MITRE ATT&CK v19
 
-| Táctica | Técnica |
-|---|---|
-| Execution | T1204 User Execution |
-| Defense Evasion | T1027 Obfuscated Files |
-| Defense Evasion | T1497 Sandbox Evasion |
-| Defense Evasion | T1070.004 File Deletion |
-| Credential Access | T1555 / T1555.003 |
-| Credential Access | T1552.001 Credentials In Files |
-| Discovery | T1518 Software Discovery |
-| C2 | T1071 Application Layer Protocol |
-| Exfiltration | T1041 Over C2 Channel |
+| Táctica | Técnica | ID |
+|---|---|---|
+| **Execution** | User Execution | T1204 |
+| **Stealth** | Obfuscated Files or Information | T1027 |
+| **Stealth** | Virtualization/Sandbox Evasion | T1497 |
+| **Stealth** | File Deletion | T1070.004 |
+| **Credential Access** | Credentials from Password Stores | T1555 |
+| **Credential Access** | Credentials from Web Browsers | T1555.003 |
+| **Credential Access** | Credentials In Files | T1552.001 |
+| **Discovery** | Software Discovery | T1518 |
+| **Command and Control** | Application Layer Protocol | T1071 |
+| **Exfiltration** | Exfiltration Over C2 Channel | T1041 |
 
 ---
 
