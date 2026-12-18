@@ -2,8 +2,6 @@
 
 JetBrains Lab es un laboratorio de **Blue Team (Network Forensics)** de la plataforma **CyberDefenders** que simula la investigación de un incidente real: un servidor web (JetBrains **TeamCity**) fue explotado, el atacante subió **webshells** y obtuvo control total del sistema, usándolo como punto de lanzamiento para actividades maliciosas posteriores, incluida manipulación de datos. Se proporciona un **PCAP** del tráfico de red durante el ataque, y el objetivo es reconstruir la línea temporal, identificar el vector de entrada, las herramientas y técnicas del atacante, y determinar el alcance del compromiso.
 
-A diferencia de los writeups de Red Team, aquí el foco está en el **análisis forense de red**: leer el PCAP, filtrar las conversaciones relevantes, extraer los artefactos del ataque y correlacionarlos con inteligencia de vulnerabilidades (CVEs) y con **MITRE ATT&CK**.
-
 ![Wireshark overview](./assets/jetbrains-wiresharks.png)
 
 ---
@@ -17,8 +15,7 @@ A diferencia de los writeups de Red Team, aquí el foco está en el **análisis 
 | **Wireshark** | Análisis principal del PCAP: filtros de visualización, Follow HTTP Streams, estadísticas de endpoints, búsqueda por contenido. |
 | **NetworkMiner** | Extracción pasiva de artefactos (archivos, credenciales, imágenes) de un PCAP sin necesidad de ejecutarlos. Útil para extraer el ZIP del webshell. |
 | **Brim** | Análisis de PCAP sobre **Zed Lake** (formato columnar), con consultas tipo `http | where ...`. Útil para búsquedas agregadas (top IPs, top URIs). |
-
-Wireshark es la herramienta principal. Las otras dos son complementarias: **NetworkMiner** para extraer ficheros, **Brim** para consultas agregadas y correlaciones a nivel de flujo.
+ 
 
 ### 1.2 Estrategia de análisis
 
